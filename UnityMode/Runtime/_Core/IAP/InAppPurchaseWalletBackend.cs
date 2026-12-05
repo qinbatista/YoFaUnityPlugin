@@ -123,6 +123,12 @@ namespace YoFaUnityPlugin.YoFaGameServices.IAP
         Task ShutdownAsync();
     }
 
+    /// <summary>
+    /// Implement alongside IInAppPurchaseWalletBackend when an account has separate wallet partitions.
+    /// A balance refresh reads the receiver's active partition. A transaction read requires its exact grant.
+    /// </summary>
+    public interface IInAppPurchaseWalletPartitionedBalances { }
+
     /// <summary>Explicit receiver startup registration, before IAP calls. No fallback to another wallet owner.</summary>
     public static class InAppPurchaseWalletBackends
     {
@@ -241,7 +247,7 @@ namespace YoFaUnityPlugin.YoFaGameServices.IAP
         {
             // Reading an authenticated wallet does not authorize a store charge or fulfillment.
             if (_retired || !HasValidContext()) return FailedSnapshot("Receiver-server IAP wallet context is invalid or retired.");
-            string requiredGrantId = _requiredGrantId;
+            string requiredGrantId = _backend is IInAppPurchaseWalletPartitionedBalances ? null : _requiredGrantId;
             if (storeTransactionId != null && !_fulfilledTransactions.TryGetValue(storeTransactionId, out requiredGrantId))
                 return FailedSnapshot("This store transaction has no verified durable fulfillment in the current operation.");
             InAppPurchaseWalletSnapshot snapshot = await _backend.ReadBalancesAsync(_context, requiredGrantId);

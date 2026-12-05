@@ -12,13 +12,13 @@ In Unity Package Manager, choose **Install package from Git URL** and paste **on
 **Native**
 
 ```text
-https://github.com/qinbatista/YoFaUnityPlugin.git?path=/NativeMode#v1.0.1
+https://github.com/qinbatista/YoFaUnityPlugin.git?path=/NativeMode#v1.0.2
 ```
 
 **Unity**
 
 ```text
-https://github.com/qinbatista/YoFaUnityPlugin.git?path=/UnityMode#v1.0.1
+https://github.com/qinbatista/YoFaUnityPlugin.git?path=/UnityMode#v1.0.2
 ```
 
 [Configure the selected mode](Docs/Integration/README.md) · [Change a provider or update the package](Docs/Integration/Providers.md) · [Instructions for AI integrations](AGENTS.md)
