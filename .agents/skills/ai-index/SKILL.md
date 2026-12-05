@@ -10,4 +10,4 @@ Ask the developer to choose **Native** or **Unity** and name the target platform
 - **Native** uses `YoFaGames.Native.YoFaGamesNative`. Integrate each vendor in the exported platform adapter. Preserve callback bindings and request IDs. [Native reference](../../../NativeMode/Reference.md)
 - **Unity** uses `YoFaGames…Controller` facades. The receiver’s configuration selects providers and owns its identifiers. Keep adapter code and generated exports with the receiver. [Provider replacement](../../../Docs/Integration/Providers.md)
 
-Verify the affected call using the selected provider. Record the target, package revision, callback and any external readback.
+Follow the [device checks](../../../Docs/Integration/README.md#verify-on-a-device). Match native logs to C# callbacks, Cloud Save files to the player ID, and Analytics events to the session ID in the selected environment.
