@@ -1,0 +1,5 @@
+<linker>
+  <assembly fullname="YoFaGameServices.Core.Ads.Custom" ignoreIfMissing="1">
+    <type fullname="YoFaUnityPlugin.Samples.ChannelAdsService" preserve="all" />
+  </assembly>
+</linker>

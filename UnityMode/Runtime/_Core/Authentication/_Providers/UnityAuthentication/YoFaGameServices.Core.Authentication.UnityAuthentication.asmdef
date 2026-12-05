@@ -1,0 +1,34 @@
+{
+  "name": "YoFaGameServices.Core.Authentication.UnityAuthentication",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.Authentication.Providers.UnityAuthentication",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.Authentication",
+    "YoFaGameServices.Core.UnityProvider.Authentication"
+  ],
+  "includePlatforms": [
+    "Editor",
+    "iOS",
+    "Android",
+    "WindowsStandalone64",
+    "macOSStandalone",
+    "LinuxStandalone64"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GS_AUTH_UNITY || GS_AUTH_APPLE_GAMECENTER || GS_AUTH_GOOGLEPLAY || UNITY_EDITOR",
+    "HAS_UNITY_AUTHENTICATION"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.services.authentication",
+      "expression": "3.0.0",
+      "define": "HAS_UNITY_AUTHENTICATION"
+    }
+  ],
+  "noEngineReferences": false
+}

@@ -1,0 +1,43 @@
+{
+  "name": "YoFaGameServices.Core.CloudSave.UnityCloudSave",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.CloudSave.Providers.UnityCloudSave",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.CloudSave",
+    "YoFaGameServices.Core.UnityProvider",
+    "YoFaGameServices.Core.UnityProvider.Authentication",
+    "Unity.Services.Core",
+    "Unity.Services.CloudSave"
+  ],
+  "includePlatforms": [
+    "Editor",
+    "iOS",
+    "Android",
+    "WindowsStandalone64",
+    "macOSStandalone",
+    "LinuxStandalone64"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GS_CLOUDSAVE_UNITY",
+    "HAS_UNITY_CLOUDSAVE",
+    "HAS_UNITY_AUTHENTICATION"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.services.cloudsave",
+      "expression": "3.0.0",
+      "define": "HAS_UNITY_CLOUDSAVE"
+    },
+    {
+      "name": "com.unity.services.authentication",
+      "expression": "3.0.0",
+      "define": "HAS_UNITY_AUTHENTICATION"
+    }
+  ],
+  "noEngineReferences": false
+}

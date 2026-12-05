@@ -1,0 +1,19 @@
+{
+  "name": "YoFaGameServices.Core.Ads.Fake",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.Ads.Providers.Fake",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.Ads"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

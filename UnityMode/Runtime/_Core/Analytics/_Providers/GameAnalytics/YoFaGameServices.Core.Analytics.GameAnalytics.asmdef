@@ -1,0 +1,28 @@
+{
+  "name": "YoFaGameServices.Core.Analytics.GameAnalytics",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.Analytics.Providers.GameAnalytics",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.Analytics"
+  ],
+  "includePlatforms": [
+    "Android"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GS_ANALYTICS_GAMEANALYTICS",
+    "HAS_GAMEANALYTICS"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.gameanalytics.sdk.unity",
+      "expression": "1.0.0",
+      "define": "HAS_GAMEANALYTICS"
+    }
+  ],
+  "noEngineReferences": false
+}

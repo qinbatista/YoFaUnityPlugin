@@ -1,0 +1,39 @@
+{
+  "name": "YoFaGameServices.Core.Authentication.AppleGameCenter",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.Authentication.Providers.AppleGameCenter",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.Authentication",
+    "YoFaGameServices.Core.UnityProvider.Authentication",
+    "Unity.Services.Authentication",
+    "Unity.Services.Core",
+    "Apple.GameKit",
+    "GUID:1e90ac084be3f8d469f923da4b9f7c81"
+  ],
+  "includePlatforms": [
+    "iOS"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GS_AUTH_APPLE_GAMECENTER",
+    "HAS_APPLE_GAMEKIT",
+    "HAS_UNITY_AUTHENTICATION"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.apple.unityplugin.gamekit",
+      "expression": "4.0.1",
+      "define": "HAS_APPLE_GAMEKIT"
+    },
+    {
+      "name": "com.unity.services.authentication",
+      "expression": "3.0.0",
+      "define": "HAS_UNITY_AUTHENTICATION"
+    }
+  ],
+  "noEngineReferences": false
+}

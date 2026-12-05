@@ -1,0 +1,26 @@
+{
+  "name": "YoFaGameServices.Core.CrashReporting.Sentry",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.CrashReporting.Providers.Sentry",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.CrashReporting"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GS_CRASH_SENTRY",
+    "HAS_SENTRY"
+  ],
+  "versionDefines": [
+    {
+      "name": "io.sentry.unity",
+      "expression": "1.0.0",
+      "define": "HAS_SENTRY"
+    }
+  ],
+  "noEngineReferences": false
+}

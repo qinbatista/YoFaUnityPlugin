@@ -1,0 +1,17 @@
+{
+  "name": "YoFaGameServices.Core.CrashReporting.Null",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.CrashReporting.Providers.Null",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.CrashReporting"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

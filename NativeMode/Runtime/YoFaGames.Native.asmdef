@@ -1,0 +1,7 @@
+{
+  "name": "YoFaGames.Native",
+  "rootNamespace": "YoFaGames.Native",
+  "references": [],
+  "overrideReferences": true,
+  "precompiledReferences": []
+}

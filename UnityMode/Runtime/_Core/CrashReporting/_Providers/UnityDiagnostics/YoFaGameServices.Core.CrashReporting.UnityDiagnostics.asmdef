@@ -1,0 +1,34 @@
+{
+  "name": "YoFaGameServices.Core.CrashReporting.UnityDiagnostics",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.CrashReporting.Providers.UnityDiagnostics",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.CrashReporting",
+    "YoFaGameServices.Core.UnityProvider",
+    "Unity.Services.CloudDiagnostics"
+  ],
+  "includePlatforms": [
+    "iOS",
+    "Android",
+    "WindowsStandalone64",
+    "macOSStandalone",
+    "LinuxStandalone64"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GS_CRASH_UNITY",
+    "HAS_UNITY_DIAGNOSTICS"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.services.cloud-diagnostics",
+      "expression": "1.0.0",
+      "define": "HAS_UNITY_DIAGNOSTICS"
+    }
+  ],
+  "noEngineReferences": false
+}

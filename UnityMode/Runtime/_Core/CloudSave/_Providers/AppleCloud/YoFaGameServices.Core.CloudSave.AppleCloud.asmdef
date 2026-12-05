@@ -1,0 +1,22 @@
+{
+  "name": "YoFaGameServices.Core.CloudSave.AppleCloud",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.CloudSave.Providers.AppleCloud",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.CloudSave"
+  ],
+  "includePlatforms": [
+    "iOS"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GS_CLOUDSAVE_APPLE",
+    "HAS_APPLE_CLOUD"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

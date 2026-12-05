@@ -1,0 +1,10 @@
+{
+  "name": "YoFaGames.Native.Tests.Editor",
+  "includePlatforms": ["Editor"],
+  "references": ["YoFaGames.Native", "YoFaGames.Native.Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "defineConstraints": ["YOFA_HAS_TEST_FRAMEWORK"],
+  "versionDefines": [
+    { "name": "com.unity.test-framework", "expression": "1.1.0", "define": "YOFA_HAS_TEST_FRAMEWORK" }
+  ]
+}

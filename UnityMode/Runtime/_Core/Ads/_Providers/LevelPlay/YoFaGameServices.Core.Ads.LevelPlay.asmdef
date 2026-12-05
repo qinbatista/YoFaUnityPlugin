@@ -1,0 +1,30 @@
+{
+  "name": "YoFaGameServices.Core.Ads.LevelPlay",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.Ads.Providers.LevelPlay",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.Ads",
+    "Unity.LevelPlay"
+  ],
+  "includePlatforms": [
+    "iOS",
+    "Android"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GS_ADS_LEVELPLAY",
+    "HAS_LEVELPLAY"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.services.levelplay",
+      "expression": "9.0.0",
+      "define": "HAS_LEVELPLAY"
+    }
+  ],
+  "noEngineReferences": false
+}

@@ -1,0 +1,23 @@
+{
+  "name": "YoFaGameServices.Core.Authentication.GooglePlayGames",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.Authentication.Providers.GooglePlayGames",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.Configuration",
+    "YoFaGameServices.Core.Authentication",
+    "YoFaGameServices.Core.UnityProvider.Authentication",
+    "Google.Play.Games"
+  ],
+  "includePlatforms": ["Android"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": ["GS_AUTH_GOOGLEPLAY || GS_AUTH_UNITY", "HAS_GOOGLE_PLAY_GAMES", "HAS_UNITY_AUTHENTICATION"],
+  "versionDefines": [
+    {"name": "com.google.play.games", "expression": "2.3.0", "define": "HAS_GOOGLE_PLAY_GAMES"},
+    {"name": "com.unity.services.authentication", "expression": "3.0.0", "define": "HAS_UNITY_AUTHENTICATION"}
+  ],
+  "noEngineReferences": false
+}

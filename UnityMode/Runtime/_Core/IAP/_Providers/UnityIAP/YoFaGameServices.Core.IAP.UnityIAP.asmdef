@@ -1,0 +1,45 @@
+{
+  "name": "YoFaGameServices.Core.IAP.UnityIAP",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.IAP",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.IAP",
+    "YoFaGameServices.Core.UnityProvider.Authentication",
+    "Unity.Services.Analytics",
+    "Unity.Services.Core",
+    "Unity.Services.Economy",
+    "Unity.Purchasing"
+  ],
+  "includePlatforms": [
+    "iOS",
+    "Android"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GAME_SERVICES_UNITY_IN_APP_PURCHASE",
+    "HAS_UNITY_IN_APP_PURCHASING_5_4",
+    "HAS_UNITY_AUTHENTICATION"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.purchasing",
+      "expression": "5.4.0",
+      "define": "HAS_UNITY_IN_APP_PURCHASING_5_4"
+    },
+    {
+      "name": "com.unity.services.economy",
+      "expression": "3.5.0",
+      "define": "HAS_UNITY_ECONOMY_3_5"
+    },
+    {
+      "name": "com.unity.services.authentication",
+      "expression": "3.0.0",
+      "define": "HAS_UNITY_AUTHENTICATION"
+    }
+  ],
+  "noEngineReferences": false
+}

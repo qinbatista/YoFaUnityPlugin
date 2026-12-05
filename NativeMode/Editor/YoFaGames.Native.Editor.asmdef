@@ -1,0 +1,5 @@
+{
+  "name": "YoFaGames.Native.Editor",
+  "rootNamespace": "YoFaGames.Native.Editor",
+  "includePlatforms": ["Editor"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "YoFaGameServices.Core.CloudSave.Fake",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.CloudSave.Providers.Fake",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.CloudSave"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

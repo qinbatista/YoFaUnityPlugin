@@ -1,0 +1,14 @@
+{
+  "name": "YoFaGameServices.Core",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

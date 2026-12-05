@@ -1,0 +1,20 @@
+{
+  "name": "YoFaGameServices.Core.UnityProvider",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.UnityProvider",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.Configuration",
+    "Unity.Services.Core"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GS_ANALYTICS_UNITY || GS_AUTH_UNITY || GS_AUTH_APPLE_GAMECENTER || GS_AUTH_GOOGLEPLAY || GS_CLOUDSAVE_UNITY || GS_REMOTECONFIG_UNITY || GAME_SERVICES_UNITY_IN_APP_PURCHASE || GS_CRASH_UNITY || UNITY_EDITOR"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

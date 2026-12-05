@@ -1,0 +1,17 @@
+{
+  "name": "YoFaGameServices.Core.Authentication.Null",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.Authentication.Providers.Null",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.Authentication"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

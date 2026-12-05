@@ -1,0 +1,5 @@
+{
+  "name": "YoFaGameServices.Core.Ads.Custom",
+  "references": ["YoFaGameServices.Core", "YoFaGameServices.Core.Ads"],
+  "defineConstraints": ["UNITY_EDITOR || GS_ADS_CUSTOM"]
+}

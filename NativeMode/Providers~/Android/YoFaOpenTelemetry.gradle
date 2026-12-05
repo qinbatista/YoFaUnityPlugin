@@ -1,0 +1,6 @@
+// Apply from the exported unityLibrary module when using the API 36 receiver.
+dependencies {
+    implementation enforcedPlatform('com.squareup.okhttp3:okhttp-bom:5.4.0')
+    implementation 'io.opentelemetry:opentelemetry-sdk-logs:1.68.0'
+    implementation 'io.opentelemetry:opentelemetry-exporter-otlp:1.68.0'
+}

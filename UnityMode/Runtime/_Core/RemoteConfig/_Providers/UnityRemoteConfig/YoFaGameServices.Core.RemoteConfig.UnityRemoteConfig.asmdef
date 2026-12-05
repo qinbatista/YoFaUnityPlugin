@@ -1,0 +1,37 @@
+{
+  "name": "YoFaGameServices.Core.RemoteConfig.UnityRemoteConfig",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.RemoteConfig.Providers.UnityRemoteConfig",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.RemoteConfig",
+    "YoFaGameServices.Core.UnityProvider",
+    "YoFaGameServices.Core.UnityProvider.Authentication",
+    "Unity.Services.RemoteConfig"
+  ],
+  "includePlatforms": [
+    "iOS",
+    "Android",
+    "WindowsStandalone64",
+    "macOSStandalone",
+    "LinuxStandalone64",
+    "WebGL"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GS_REMOTECONFIG_UNITY",
+    "HAS_UNITY_REMOTE_CONFIG"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.remote-config",
+      "expression": "4.2.0",
+      "define": "HAS_UNITY_REMOTE_CONFIG"
+    }
+  ],
+  "noEngineReferences": false
+}
+

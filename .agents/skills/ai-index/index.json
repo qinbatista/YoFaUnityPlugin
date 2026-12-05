@@ -1,0 +1,22 @@
+{
+  "project": "YoFaUnityPlugin",
+  "install": "Docs/Integration/README.md",
+  "updates": "Docs/Integration/Providers.md",
+  "modes": {
+    "native": {
+      "package": "NativeMode/package.json",
+      "api": "NativeMode/Runtime/YoFaGamesNative.cs",
+      "android": "NativeMode/Templates~/Android/YoFaNativeAdapter.java",
+      "ios": "NativeMode/Templates~/iOS/YoFaNativeAdapter.mm",
+      "providers": "NativeMode/Providers~/README.md"
+    },
+    "unity": {
+      "package": "UnityMode/package.json",
+      "services": "UnityMode/Runtime/_Core",
+      "build": "UnityMode/Editor",
+      "configuration": "UnityMode/Runtime/_Core/_Configuration",
+      "ads": "UnityMode/Runtime/_Core/Ads",
+      "customAdsSample": "UnityMode/Samples~/CustomAds/ChannelAdsService.cs"
+    }
+  }
+}

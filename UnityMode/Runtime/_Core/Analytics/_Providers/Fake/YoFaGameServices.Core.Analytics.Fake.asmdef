@@ -1,0 +1,19 @@
+{
+  "name": "YoFaGameServices.Core.Analytics.Fake",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.Analytics.Providers.Fake",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.Analytics"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

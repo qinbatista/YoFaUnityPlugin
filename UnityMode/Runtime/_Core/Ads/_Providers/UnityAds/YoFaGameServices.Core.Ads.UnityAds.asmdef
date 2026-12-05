@@ -1,0 +1,30 @@
+{
+  "name": "YoFaGameServices.Core.Ads.UnityAds",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.Ads.Providers.UnityAds",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.Ads",
+    "UnityEngine.Advertisements"
+  ],
+  "includePlatforms": [
+    "iOS",
+    "Android"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GS_ADS_UNITY",
+    "HAS_UNITY_ADS"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.ads",
+      "expression": "4.0.0",
+      "define": "HAS_UNITY_ADS"
+    }
+  ],
+  "noEngineReferences": false
+}

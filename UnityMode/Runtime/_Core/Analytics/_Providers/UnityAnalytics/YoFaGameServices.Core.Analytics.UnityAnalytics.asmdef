@@ -1,0 +1,36 @@
+{
+  "name": "YoFaGameServices.Core.Analytics.UnityAnalytics",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.Analytics.Providers.UnityAnalytics",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.Analytics",
+    "YoFaGameServices.Core.UnityProvider",
+    "Unity.Services.Analytics"
+  ],
+  "includePlatforms": [
+    "Editor",
+    "iOS",
+    "Android",
+    "WindowsStandalone64",
+    "macOSStandalone",
+    "LinuxStandalone64",
+    "WebGL"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GS_ANALYTICS_UNITY || UNITY_EDITOR",
+    "HAS_UNITY_ANALYTICS"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.services.analytics",
+      "expression": "2.0.0",
+      "define": "HAS_UNITY_ANALYTICS"
+    }
+  ],
+  "noEngineReferences": false
+}

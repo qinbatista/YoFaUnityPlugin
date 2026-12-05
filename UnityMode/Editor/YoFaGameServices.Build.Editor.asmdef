@@ -1,0 +1,19 @@
+{
+  "name": "YoFaGameServices.Build.Editor",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.Build.Editor",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.Configuration"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

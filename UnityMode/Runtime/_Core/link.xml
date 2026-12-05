@@ -1,0 +1,26 @@
+<linker>
+  <assembly fullname="YoFaGameServices.Core.Analytics"><type fullname="YoFaUnityPlugin.YoFaGameServices.Analytics.YoFaGameServicesAnalyticsContributor" preserve="all" /></assembly>
+  <assembly fullname="YoFaGameServices.Core.Authentication"><type fullname="YoFaUnityPlugin.YoFaGameServices.Authentication.YoFaGameServicesAuthenticationContributor" preserve="all" /></assembly>
+  <assembly fullname="YoFaGameServices.Core.CloudSave"><type fullname="YoFaUnityPlugin.YoFaGameServices.CloudSave.YoFaGameServicesCloudSaveContributor" preserve="all" /></assembly>
+  <assembly fullname="YoFaGameServices.Core.CrashReporting"><type fullname="YoFaUnityPlugin.YoFaGameServices.CrashReporting.YoFaGameServicesCrashReportingContributor" preserve="all" /></assembly>
+  <assembly fullname="YoFaGameServices.Core.IAP"><type fullname="YoFaUnityPlugin.YoFaGameServices.IAP.YoFaGameServicesIAPContributor" preserve="all" /></assembly>
+  <assembly fullname="YoFaGameServices.Core.Ads"><type fullname="YoFaUnityPlugin.YoFaGameServices.Ads.YoFaGameServicesAdsContributor" preserve="all" /></assembly>
+  <assembly fullname="YoFaGameServices.Core.RemoteConfig"><type fullname="YoFaUnityPlugin.YoFaGameServices.RemoteConfig.YoFaGameServicesRemoteConfigContributor" preserve="all" /></assembly>
+  <assembly fullname="YoFaGameServices.Core.Analytics.UnityAnalytics" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.Analytics.Null" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.Authentication.UnityAuthentication" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.Authentication.AppleGameCenter" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.Authentication.GooglePlayGames" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.Authentication.Null" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.CloudSave.UnityCloudSave" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.CloudSave.Null" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.CrashReporting.UnityDiagnostics" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.CrashReporting.Null" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.IAP.UnityIAP" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.IAP.Null" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.Ads.UnityAds" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.Ads.LevelPlay" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.Ads.Null" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.RemoteConfig.UnityRemoteConfig" preserve="all" />
+  <assembly fullname="YoFaGameServices.Core.RemoteConfig.Null" preserve="all" />
+</linker>

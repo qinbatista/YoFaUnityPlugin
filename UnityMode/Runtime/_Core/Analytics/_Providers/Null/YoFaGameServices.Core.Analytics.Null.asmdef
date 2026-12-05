@@ -1,0 +1,17 @@
+{
+  "name": "YoFaGameServices.Core.Analytics.Null",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.Analytics.Providers.Null",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.Analytics"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

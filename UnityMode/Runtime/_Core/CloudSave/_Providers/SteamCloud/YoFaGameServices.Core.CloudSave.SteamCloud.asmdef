@@ -1,0 +1,30 @@
+{
+  "name": "YoFaGameServices.Core.CloudSave.SteamCloud",
+  "rootNamespace": "YoFaUnityPlugin.YoFaGameServices.CloudSave.Providers.SteamCloud",
+  "references": [
+    "YoFaGameServices.Core",
+    "YoFaGameServices.Core.CloudSave"
+  ],
+  "includePlatforms": [
+    "WindowsStandalone64",
+    "macOSStandalone",
+    "LinuxStandalone64"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "GS_CLOUDSAVE_STEAM",
+    "HAS_STEAMWORKS"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.steamworks.net",
+      "expression": "1.0.0",
+      "define": "HAS_STEAMWORKS"
+    }
+  ],
+  "noEngineReferences": false
+}
