@@ -1,6 +1,8 @@
 using System;
 using System.Threading.Tasks;
 using Unity.Services.Core;
+using Unity.Services.Core.Environments.Internal;
+using Unity.Services.Core.Internal;
 using UnityEngine;
 
 namespace YoFaUnityPlugin.YoFaGameServices.UnityProvider
@@ -50,13 +52,27 @@ namespace YoFaUnityPlugin.YoFaGameServices.UnityProvider
                 options.SetOption(UnityServicesEnvironmentOptionKey, environmentName);
                 await UnityServices.InitializeAsync(options);
 
-                Debug.Log("[YOFA_UNITY_SERVICES] state=initialized environment=" + environmentName);
-                return ServiceResult.Success("Unity Services initialized for requested environment '" + environmentName + "'.");
+                // UGS reuses the first initialization, including options selected by another caller.
+                ServiceResult active = VerifyInitializedEnvironment(environmentName, CoreRegistry.Instance);
+                if (active.Succeeded) Debug.Log("[YOFA_UNITY_SERVICES] state=initialized environment=" + environmentName);
+                return active;
             }
             catch (Exception exception)
             {
                 return ServiceResult.Failure(ServiceError.Unknown, "Unity Services initialization failed: " + exception.Message);
             }
+        }
+
+        private static ServiceResult VerifyInitializedEnvironment(string expected, CoreRegistry registry)
+        {
+            if (registry == null || !registry.TryGetServiceComponent<IEnvironments>(out var environments) ||
+                string.IsNullOrWhiteSpace(environments?.Current))
+                return ServiceResult.Failure(ServiceError.Configuration, "Unity Services did not report its initialized environment.");
+
+            string active = environments.Current;
+            if (!string.Equals(active, expected, StringComparison.Ordinal))
+                return ServiceResult.Failure(ServiceError.Configuration, "Unity Services is using environment '" + active + "', but the project requires '" + expected + "'.");
+            return ServiceResult.Success("Unity Services is using environment '" + active + "'.");
         }
 
         private static string ResolveEnvironmentName()

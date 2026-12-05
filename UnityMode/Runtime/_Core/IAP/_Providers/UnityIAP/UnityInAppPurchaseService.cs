@@ -25,6 +25,7 @@ namespace YoFaUnityPlugin.YoFaGameServices.IAP.Providers.UnityIAP
         private readonly Dictionary<string, PendingOrder> _unfulfilledOrders = new Dictionary<string, PendingOrder>(StringComparer.Ordinal);
         private readonly HashSet<string> _deferredProducts = new HashSet<string>(StringComparer.Ordinal);
         private bool _hasCompletePurchaseInventory;
+        private readonly HashSet<string> _checkingPurchaseReadiness = new HashSet<string>(StringComparer.Ordinal);
         private readonly Dictionary<string, TaskCompletionSource<InAppPurchaseResult>> _purchaseRequests = new Dictionary<string, TaskCompletionSource<InAppPurchaseResult>>(StringComparer.Ordinal);
         private readonly Dictionary<string, PurchaseConfirmationRequest> _confirmationRequests = new Dictionary<string, PurchaseConfirmationRequest>(StringComparer.Ordinal);
         private readonly Dictionary<string, Task> _processingPurchases = new Dictionary<string, Task>(StringComparer.Ordinal);
@@ -148,11 +149,18 @@ namespace YoFaUnityPlugin.YoFaGameServices.IAP.Providers.UnityIAP
         {
             Product unityProduct;
             if (!_unityProducts.TryGetValue(product.Id, out unityProduct)) return InAppPurchaseResult.Failure(product.Id, ServiceError.Configuration, "Unity IAP did not load " + product.Id + ".");
-            if (_purchaseRequests.ContainsKey(product.Id)) return InAppPurchaseResult.Failure(product.Id, ServiceError.DuplicateOperation, "A purchase is already in progress for " + product.Id + ".");
+            if (_purchaseRequests.ContainsKey(product.Id) || _checkingPurchaseReadiness.Contains(product.Id))
+                return InAppPurchaseResult.Failure(product.Id, ServiceError.DuplicateOperation, "A purchase is already in progress for " + product.Id + ".");
             if (_walletSession != null)
             {
-                ServiceResult readiness = await _walletSession.CheckReadinessAsync();
-                if (!readiness.Succeeded) return InAppPurchaseResult.Failure(product.Id, readiness.Error, readiness.Message);
+                // A native pending callback must only see requests that passed wallet readiness.
+                _checkingPurchaseReadiness.Add(product.Id);
+                try
+                {
+                    ServiceResult readiness = await _walletSession.CheckReadinessAsync();
+                    if (!readiness.Succeeded) return InAppPurchaseResult.Failure(product.Id, readiness.Error, readiness.Message);
+                }
+                finally { _checkingPurchaseReadiness.Remove(product.Id); }
             }
 
             TaskCompletionSource<InAppPurchaseResult> completion = new TaskCompletionSource<InAppPurchaseResult>(TaskCreationOptions.RunContinuationsAsynchronously);

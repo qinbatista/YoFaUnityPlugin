@@ -1,7 +1,7 @@
 {
   "name": "com.yofagames.native-bridge",
   "displayName": "YoFa Games Native Bridge",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "unity": "6000.0",
   "description": "Game calls and editable Android and iOS export adapters for YoFa Native mode.",
   "dependencies": {

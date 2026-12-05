@@ -1,7 +1,7 @@
 {
   "name": "com.yofagames.unity-services",
   "displayName": "YoFa Unity Services",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "unity": "6000.6",
   "description": "YoFa service facades with Unity providers for purchases, sign-in, ads, analytics, cloud saves, diagnostics and remote configuration.",
   "samples": [

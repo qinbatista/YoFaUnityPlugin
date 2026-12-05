@@ -16,7 +16,11 @@
       "build": "UnityMode/Editor",
       "configuration": "UnityMode/Runtime/_Core/_Configuration",
       "ads": "UnityMode/Runtime/_Core/Ads",
-      "customAdsSample": "UnityMode/Samples~/CustomAds/ChannelAdsService.cs"
+      "customAdsSample": "UnityMode/Samples~/CustomAds/ChannelAdsService.cs",
+      "iapFacade": "UnityMode/Runtime/_Core/IAP/YoFaGamesIAPController.cs",
+      "iapWalletContract": "UnityMode/Runtime/_Core/IAP/InAppPurchaseWalletBackend.cs",
+      "iapNativeCallbacks": "UnityMode/Runtime/_Core/IAP/_Providers/UnityIAP/UnityInAppPurchaseService.NativeStore.cs",
+      "ugsRuntime": "UnityMode/Runtime/_Core/_UnityProvider/YoFaGamesUnityProviderRuntime.cs"
     }
   }
 }

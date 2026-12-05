@@ -4,7 +4,8 @@
   "references": [
     "YoFaGameServices.Core",
     "YoFaGameServices.Core.Configuration",
-    "Unity.Services.Core"
+    "Unity.Services.Core",
+    "Unity.Services.Core.Internal"
   ],
   "includePlatforms": [],
   "excludePlatforms": [],
